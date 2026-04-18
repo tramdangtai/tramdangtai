@@ -1,11 +1,17 @@
-- 👋 Hi, I’m @tramdangtai
-- 👀 I'm interested in technology, data and how it can be used to help people work faster and more efficiently.
-- 🌱 I’m currently learning Python programming language and data visualization with Power BI.
-- 💞️ I am looking to work as a data analyst.
-- 📫 How to reach me: fb: Trầm Đăng Tài, mail: dattram41@gmail.com.
+👋 Hi, I’m @tramdangtai  
 
+I work on real-world data problems — mainly using Excel, Power Query (M), and lightweight data structures.
 
-<!---
-tramdangtai/tramdangtai is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I’m interested in:
+- How data is actually processed and transformed behind the scenes  
+- Building simple but reliable data workflows  
+- Improving performance and correctness in data handling  
+
+🌱 Currently exploring:
+- Power Query (M) at a deeper level  
+- Python for data processing  
+- Better ways to structure and reuse data logic  
+
+Most of what I build here comes from real problems I encountered — not tutorials.
+
+📫 Reach me at: dattram41@gmail.com
