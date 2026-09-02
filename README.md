@@ -1,6 +1,10 @@
 # TRAM DANG TAI
 
+**🇬🇧 English** | [🇻🇳 Đọc bản tiếng Việt](README.vi.md)
+
 **Analytics Engineer / Data Operations** in retail and FMCG. I build the data systems that reports sit on, not just the reports.
+
+📊 **Live portfolio: [tramdangtai.github.io/data-analyst-portfolio](https://tramdangtai.github.io/data-analyst-portfolio/)** (17 projects, full descriptions)
 
 Most of my work starts the same way: a team is doing something by hand, by memory, or by asking one person who happens to know. I find where the data actually flows, put it somewhere it can be reused, and make the thing run on a schedule instead of on a request.
 
@@ -31,6 +35,7 @@ More: [local-data-repository](https://github.com/tramdangtai/local-data-reposito
 
 | Repo | What is in it |
 | --- | --- |
+| [data-analyst-portfolio](https://tramdangtai.github.io/data-analyst-portfolio/) | The full portfolio site. 17 projects with complete descriptions, certificates and writing. Static, JSON-driven, no backend. |
 | [real-world-data-problems](https://github.com/tramdangtai/real-world-data-problems) | Excel and Power Query problems taken from real work, written as Overview / Problem / Constraints / Thinking / Solution / Optimization. Includes correctness vs performance tradeoffs, dynamic file filtering, and latest-value-by-group. |
 | [ubl-digital-twin](https://github.com/tramdangtai/ubl-digital-twin) | Planogram web app for a 300+ store, 20 retailer footprint. Three user roles. Live at [ubl-digital-twin.vercel.app](https://ubl-digital-twin.vercel.app). Honest status: it had not gone into production when I left; one Trade Marketing user picked it up on their own 12 days later. |
 | [powerbi_projects](https://github.com/tramdangtai/powerbi_projects) | Power BI dashboards: customer churn analysis, failed order analysis. |
