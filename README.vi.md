@@ -37,7 +37,7 @@ Thêm: [local-data-repository](https://github.com/tramdangtai/local-data-reposit
 | --- | --- |
 | [data-analyst-portfolio](https://tramdangtai.github.io/data-analyst-portfolio/) | Trang portfolio đầy đủ. 17 dự án có mô tả chi tiết, chứng chỉ, bài viết. Trang tĩnh chạy bằng JSON, không backend. |
 | [real-world-data-problems](https://github.com/tramdangtai/real-world-data-problems) | Các bài toán Excel và Power Query lấy từ việc thật, viết theo cấu trúc Overview / Problem / Constraints / Thinking / Solution / Optimization. Có cả phần đánh đổi giữa đúng và nhanh, lọc file động theo năm tháng, lấy giá trị mới nhất theo nhóm. |
-| [ubl-digital-twin](https://github.com/tramdangtai/ubl-digital-twin) | Web app quản lý planogram cho phạm vi hơn 300 store thuộc 20 retailer, 3 vai người dùng. Chạy tại [ubl-digital-twin.vercel.app](https://ubl-digital-twin.vercel.app). Nói rõ trạng thái: chưa vận hành chính thức khi mình nghỉ; 12 ngày sau đó có một bạn Trade Marketing tự mở ra dùng. |
+| [planogram-demo](https://github.com/tramdangtai/planogram-demo) | Sơ đồ trưng bày kệ siêu thị lưu dưới dạng dữ liệu, làm lại thành bản demo công khai với dữ liệu bịa. Chạy tại [planogram-demo](https://planogram-demo.damhoanhien.workers.dev). App gốc có 3 vai người dùng, cho phạm vi hơn 300 store thuộc 20 retailer. Nói rõ trạng thái: chưa vận hành chính thức khi mình nghỉ; 12 ngày sau đó có một bạn Trade Marketing tự mở ra dùng. |
 | [powerbi_projects](https://github.com/tramdangtai/powerbi_projects) | Dashboard Power BI: phân tích khách hàng rời bỏ, phân tích đơn hàng thất bại. |
 | [webscraping_projects](https://github.com/tramdangtai/webscraping_projects) | Script Python cào dữ liệu báo cáo tài chính và báo cáo điện tử. |
 

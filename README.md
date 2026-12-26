@@ -37,7 +37,7 @@ More: [local-data-repository](https://github.com/tramdangtai/local-data-reposito
 | --- | --- |
 | [data-analyst-portfolio](https://tramdangtai.github.io/data-analyst-portfolio/) | The full portfolio site. 17 projects with complete descriptions, certificates and writing. Static, JSON-driven, no backend. |
 | [real-world-data-problems](https://github.com/tramdangtai/real-world-data-problems) | Excel and Power Query problems taken from real work, written as Overview / Problem / Constraints / Thinking / Solution / Optimization. Includes correctness vs performance tradeoffs, dynamic file filtering, and latest-value-by-group. |
-| [ubl-digital-twin](https://github.com/tramdangtai/ubl-digital-twin) | Planogram web app for a 300+ store, 20 retailer footprint. Three user roles. Live at [ubl-digital-twin.vercel.app](https://ubl-digital-twin.vercel.app). Honest status: it had not gone into production when I left; one Trade Marketing user picked it up on their own 12 days later. |
+| [planogram-demo](https://github.com/tramdangtai/planogram-demo) | Supermarket shelf layouts stored as data, rebuilt as a public demo with made-up data. Live at [planogram-demo](https://planogram-demo.damhoanhien.workers.dev/?lang=en). The original three-role app covered a 300+ store, 20 retailer footprint. Honest status: it had not gone into production when I left; one Trade Marketing user picked it up on their own 12 days later. |
 | [powerbi_projects](https://github.com/tramdangtai/powerbi_projects) | Power BI dashboards: customer churn analysis, failed order analysis. |
 | [webscraping_projects](https://github.com/tramdangtai/webscraping_projects) | Python scrapers for Vietnamese financial statement and e-document sources. |
 
