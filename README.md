@@ -4,7 +4,9 @@
 
 **Analytics Engineer / Data Operations** in retail and FMCG. I build the data systems that reports sit on, not just the reports.
 
-📊 **Live portfolio: [tramdangtai.github.io/data-analyst-portfolio](https://tramdangtai.github.io/data-analyst-portfolio/)** (17 projects, full descriptions)
+👤 **Profile and contact: [tramdangtai.damhoanhien.workers.dev](https://tramdangtai.damhoanhien.workers.dev/?lang=en)** (experience, skills, certificates)
+
+📊 **Live portfolio: [tramdangtai.github.io/data-analyst-portfolio](https://tramdangtai.github.io/data-analyst-portfolio/)** (19 projects, full descriptions)
 
 Most of my work starts the same way: a team is doing something by hand, by memory, or by asking one person who happens to know. I find where the data actually flows, put it somewhere it can be reused, and make the thing run on a schedule instead of on a request.
 
@@ -35,7 +37,7 @@ More: [local-data-repository](https://github.com/tramdangtai/local-data-reposito
 
 | Repo | What is in it |
 | --- | --- |
-| [data-analyst-portfolio](https://tramdangtai.github.io/data-analyst-portfolio/) | The full portfolio site. 17 projects with complete descriptions, certificates and writing. Static, JSON-driven, no backend. |
+| [data-analyst-portfolio](https://tramdangtai.github.io/data-analyst-portfolio/) | The full portfolio site. 19 projects with complete descriptions and writing. Static, JSON-driven, no backend. |
 | [real-world-data-problems](https://github.com/tramdangtai/real-world-data-problems) | Excel and Power Query problems taken from real work, written as Overview / Problem / Constraints / Thinking / Solution / Optimization. Includes correctness vs performance tradeoffs, dynamic file filtering, and latest-value-by-group. |
 | [planogram-demo](https://github.com/tramdangtai/planogram-demo) | Supermarket shelf layouts stored as data, rebuilt as a public demo with made-up data. Live at [planogram-demo](https://planogram-demo.damhoanhien.workers.dev/?lang=en). The original three-role app covered a 300+ store, 20 retailer footprint. Honest status: it had not gone into production when I left; one Trade Marketing user picked it up on their own 12 days later. |
 | [powerbi_projects](https://github.com/tramdangtai/powerbi_projects) | Power BI dashboards: customer churn analysis, failed order analysis. |

@@ -4,7 +4,9 @@
 
 **Analytics Engineer / Data Operations** trong ngành bán lẻ và FMCG. Mình xây hệ thống dữ liệu để báo cáo đứng lên được, chứ không chỉ làm báo cáo.
 
-📊 **Portfolio đầy đủ: [tramdangtai.github.io/data-analyst-portfolio](https://tramdangtai.github.io/data-analyst-portfolio/)** (17 dự án, có mô tả chi tiết)
+👤 **Hồ sơ và liên lạc: [tramdangtai.damhoanhien.workers.dev](https://tramdangtai.damhoanhien.workers.dev)** (kinh nghiệm, kỹ năng, chứng chỉ)
+
+📊 **Portfolio đầy đủ: [tramdangtai.github.io/data-analyst-portfolio](https://tramdangtai.github.io/data-analyst-portfolio/)** (19 dự án, có mô tả chi tiết)
 
 Phần lớn việc mình làm bắt đầu giống nhau: một team đang làm thủ công, làm bằng trí nhớ, hoặc phải đi hỏi đúng một người tình cờ biết. Mình đi tìm xem dữ liệu thật sự chạy đường nào, đưa nó về chỗ dùng lại được, rồi làm cho nó chạy theo lịch thay vì chạy theo yêu cầu.
 
@@ -35,7 +37,7 @@ Thêm: [local-data-repository](https://github.com/tramdangtai/local-data-reposit
 
 | Repo | Trong đó có gì |
 | --- | --- |
-| [data-analyst-portfolio](https://tramdangtai.github.io/data-analyst-portfolio/) | Trang portfolio đầy đủ. 17 dự án có mô tả chi tiết, chứng chỉ, bài viết. Trang tĩnh chạy bằng JSON, không backend. |
+| [data-analyst-portfolio](https://tramdangtai.github.io/data-analyst-portfolio/) | Trang portfolio đầy đủ. 19 dự án có mô tả chi tiết và bài viết. Trang tĩnh chạy bằng JSON, không backend. |
 | [real-world-data-problems](https://github.com/tramdangtai/real-world-data-problems) | Các bài toán Excel và Power Query lấy từ việc thật, viết theo cấu trúc Overview / Problem / Constraints / Thinking / Solution / Optimization. Có cả phần đánh đổi giữa đúng và nhanh, lọc file động theo năm tháng, lấy giá trị mới nhất theo nhóm. |
 | [planogram-demo](https://github.com/tramdangtai/planogram-demo) | Sơ đồ trưng bày kệ siêu thị lưu dưới dạng dữ liệu, làm lại thành bản demo công khai với dữ liệu bịa. Chạy tại [planogram-demo](https://planogram-demo.damhoanhien.workers.dev). App gốc có 3 vai người dùng, cho phạm vi hơn 300 store thuộc 20 retailer. Nói rõ trạng thái: chưa vận hành chính thức khi mình nghỉ; 12 ngày sau đó có một bạn Trade Marketing tự mở ra dùng. |
 | [powerbi_projects](https://github.com/tramdangtai/powerbi_projects) | Dashboard Power BI: phân tích khách hàng rời bỏ, phân tích đơn hàng thất bại. |
